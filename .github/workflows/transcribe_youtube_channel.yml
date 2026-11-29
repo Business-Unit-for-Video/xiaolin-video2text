@@ -79,7 +79,7 @@ jobs:
 
       - name: 准备 YouTube Cookie
         env:
-          YOUTUBE_COOKIE_EXPORT: ${{ secrets.YOUTUBE_SOURCE_COOKIE_FILE_VIDEO2TEXT }}
+          YOUTUBE_COOKIE_EXPORT: ${{ secrets.YOUTUBE_SOURCE_COOKIE_FILE_XIAOLIN }}
         run: python scripts/prepare_youtube_cookies.py
 
       - name: 配置提交身份
@@ -122,4 +122,3 @@ jobs:
       - name: 清理临时 Cookie
         if: always()
         run: rm -f youtube_cookies.txt
-

@@ -1,4 +1,4 @@
-"""Normalize an optional repository secret without printing credential values."""
+"""Normalize a required repository secret without printing credential values."""
 from __future__ import annotations
 
 import os
@@ -12,7 +12,7 @@ from normalize_youtube_cookies import normalize
 def prepare_cookie_export(content: str, path: Path) -> tuple[int, int]:
     if not content.strip():
         path.unlink(missing_ok=True)
-        return 0, 0
+        raise ValueError("仓库 YouTube Cookie Secret 缺失或为空")
     content = content.lstrip("\ufeff").strip()
     if content.startswith("```"):
         lines = content.splitlines()[1:]
@@ -52,9 +52,8 @@ def main() -> None:
     if rows:
         print(f"YouTube Cookie 格式检查通过：{rows} 条 YouTube Cookie，{usable} 条未过期/会话 Cookie")
     else:
-        print("未配置 Cookie，使用公开访问；若 YouTube 要求登录请设置仓库 Secret")
+        raise SystemExit("YouTube Cookie Secret 缺失，请在此仓库 Actions secrets 中配置")
 
 
 if __name__ == "__main__":
     main()
-
