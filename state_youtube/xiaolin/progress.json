@@ -1,15 +1,15 @@
 {
-  "status": "finished_with_errors",
-  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/xiaolin/Hbu1xkXcPNU.%(ext)s', 'https://www.youtube.com/watch?v=Hbu1xkXcPNU'])",
+  "status": "done_one",
+  "note": "one video processed, more pending",
   "destination": "xiaolin",
   "channel_url": "https://www.youtube.com/@xiao_lin_shuo",
   "include_members": false,
   "queue_total": 166,
-  "queue_index": 17,
-  "updated_at": 1795940349,
-  "updated_at_readable": "2026-11-29 08:19:09",
-  "current_video_id": "Hbu1xkXcPNU",
-  "current_title": "Possessing a mountain of gold, yet transformed into a living hell, what exactly happened to Venez...",
-  "current_url": "https://www.youtube.com/watch?v=Hbu1xkXcPNU",
+  "queue_index": 18,
+  "updated_at": 1795973780,
+  "updated_at_readable": "2026-11-29 17:36:20",
+  "current_video_id": "gFtlAMEVmcs",
+  "current_title": "[Year-End Summary] A Comprehensive Overview of the Global Economy Over the Past Year | The New La...",
+  "current_url": "https://www.youtube.com/watch?v=gFtlAMEVmcs",
   "current_tab": "videos"
 }

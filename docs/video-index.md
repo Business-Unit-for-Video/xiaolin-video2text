@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@xiao_lin_shuo)。
 
-共 166 条：已转写 3，待转写 149，失败待处理 14，文件不完整 0。
+共 166 条：已转写 4，待转写 148，失败待处理 14，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -25,7 +25,7 @@
 | [Having worked in social media for six years, I want to say…](https://www.youtube.com/watch?v=Lb60mjM5B1U) | 未分类 | 15:26 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_Lb60mjM5B1U.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_Lb60mjM5B1U.txt) |
 | [Who is behind the massive collapse in gold and silver prices?](https://www.youtube.com/watch?v=mU_jDXfjYTA) | 未分类 | 18:50 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_mU_jDXfjYTA.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_mU_jDXfjYTA.txt) |
 | [Possessing a mountain of gold, yet transformed into a living hell, what exactly happened to Venez...](https://www.youtube.com/watch?v=Hbu1xkXcPNU) | 未分类 | 34:21 | 失败待处理 | — | — |
-| [\[Year-End Summary\] A Comprehensive Overview of the Global Economy Over the Past Year \| The New La...](https://www.youtube.com/watch?v=gFtlAMEVmcs) | 未分类 | 43:55 | 待转写 | — | — |
+| [\[Year-End Summary\] A Comprehensive Overview of the Global Economy Over the Past Year \| The New La...](https://www.youtube.com/watch?v=gFtlAMEVmcs) | 未分类 | 43:55 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_gFtlAMEVmcs.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_gFtlAMEVmcs.txt) |
 | [All you need to know about - Sport Betting](https://www.youtube.com/watch?v=hhtMlRZLJ0g) | 未分类 | 35:49 | 待转写 | — | — |
 | [GDP Can Be Deceiving \| Understanding GDP in One Go](https://www.youtube.com/watch?v=P-NmMX9rlYQ) | 未分类 | 20:35 | 待转写 | — | — |
 | [那些被制裁最最严重的国家，都怎么样了?](https://www.youtube.com/watch?v=zsFTTKNLcXM) | 未分类 | 31:43 | 待转写 | — | — |
