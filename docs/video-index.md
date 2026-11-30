@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@xiao_lin_shuo)。
 
-共 166 条：已转写 8，待转写 143，失败待处理 15，文件不完整 0。
+共 166 条：已转写 9，待转写 142，失败待处理 15，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -31,7 +31,7 @@
 | [那些被制裁最最严重的国家，都怎么样了?](https://www.youtube.com/watch?v=zsFTTKNLcXM) | 未分类 | 31:43 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_zsFTTKNLcXM.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_zsFTTKNLcXM.txt) |
 | [Behind the plunge in the US dollar...](https://www.youtube.com/watch?v=SdZ-hvVdFTk) | 未分类 | 19:06 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_SdZ-hvVdFTk.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_SdZ-hvVdFTk.txt) |
 | [一口气了解伊朗经济](https://www.youtube.com/watch?v=uQJF5fcjFbg) | 未分类 | 32:17 | 失败待处理 | — | — |
-| [Is the Robot Age Finally Here?](https://www.youtube.com/watch?v=HTa1uc_kmHQ) | 未分类 | 16:07 | 待转写 | — | — |
+| [Is the Robot Age Finally Here?](https://www.youtube.com/watch?v=HTa1uc_kmHQ) | 未分类 | 16:07 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_HTa1uc_kmHQ.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_HTa1uc_kmHQ.txt) |
 | [一口气了解期货 (下)](https://www.youtube.com/watch?v=Ylvr5hl6hYo) | 未分类 | 27:04 | 待转写 | — | — |
 | [一口气了解期货 (上)](https://www.youtube.com/watch?v=8qAHj1a0H4c) | 未分类 | 25:27 | 待转写 | — | — |
 | [Everything You Need to Know About Stablecoins](https://www.youtube.com/watch?v=tm09cMTBTSU) | 未分类 | 28:36 | 待转写 | — | — |

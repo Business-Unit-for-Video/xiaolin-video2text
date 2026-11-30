@@ -1,15 +1,15 @@
 {
-  "status": "finished_with_errors",
-  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/xiaolin/uQJF5fcjFbg.%(ext)s', 'https://www.youtube.com/watch?v=uQJF5fcjFbg'])",
+  "status": "done_one",
+  "note": "one video processed, more pending",
   "destination": "xiaolin",
   "channel_url": "https://www.youtube.com/@xiao_lin_shuo",
   "include_members": false,
   "queue_total": 166,
-  "queue_index": 23,
-  "updated_at": 1795977352,
-  "updated_at_readable": "2026-11-29 18:35:52",
-  "current_video_id": "uQJF5fcjFbg",
-  "current_title": "一口气了解伊朗经济",
-  "current_url": "https://www.youtube.com/watch?v=uQJF5fcjFbg",
+  "queue_index": 24,
+  "updated_at": 1796029767,
+  "updated_at_readable": "2026-11-30 09:09:27",
+  "current_video_id": "HTa1uc_kmHQ",
+  "current_title": "Is the Robot Age Finally Here?",
+  "current_url": "https://www.youtube.com/watch?v=HTa1uc_kmHQ",
   "current_tab": "videos"
 }
