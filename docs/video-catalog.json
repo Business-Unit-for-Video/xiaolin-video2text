@@ -3,10 +3,10 @@
   "channel_url": "https://www.youtube.com/@xiao_lin_shuo",
   "repository": "Business-Unit-for-Video/xiaolin-video2text",
   "destination": "xiaolin",
-  "generated_at": "2026-11-30 10:25:41",
+  "generated_at": "2026-11-30 10:33:07",
   "counts": {
-    "completed": 15,
-    "pending": 136,
+    "completed": 16,
+    "pending": 135,
     "failed": 15,
     "partial": 0
   },
@@ -441,9 +441,9 @@
       "playlist_title": null,
       "playlist_index": null,
       "availability": null,
-      "transcript_status": "pending",
-      "plain_url": null,
-      "timestamps_url": null
+      "transcript_status": "completed",
+      "plain_url": "https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_Op_lsH_ys5g.txt",
+      "timestamps_url": "https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_Op_lsH_ys5g.txt"
     },
     {
       "id": "XCqFwufI_KM",
