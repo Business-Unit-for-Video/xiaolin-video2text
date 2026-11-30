@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@xiao_lin_shuo)。
 
-共 166 条：已转写 27，待转写 124，失败待处理 15，文件不完整 0。
+共 166 条：已转写 28，待转写 123，失败待处理 15，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -50,7 +50,7 @@
 | [全球最大奶茶公司的秘密](https://www.youtube.com/watch?v=BHxJg38OiOs) | 未分类 | 14:42 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_BHxJg38OiOs.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_BHxJg38OiOs.txt) |
 | [一口气了解2024年的全球经济](https://www.youtube.com/watch?v=IQwDauuFxNA) | 未分类 | 41:44 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_IQwDauuFxNA.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_IQwDauuFxNA.txt) |
 | [乐高到底靠什么赚了这么多钱?](https://www.youtube.com/watch?v=n7s5bWD4_mA) | 未分类 | 23:59 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_n7s5bWD4_mA.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_n7s5bWD4_mA.txt) |
-| [供应链到底有多重要? \| Supply Chain](https://www.youtube.com/watch?v=5nTPBvQZm-s) | 未分类 | 18:53 | 待转写 | — | — |
+| [供应链到底有多重要? \| Supply Chain](https://www.youtube.com/watch?v=5nTPBvQZm-s) | 未分类 | 18:53 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_5nTPBvQZm-s.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_5nTPBvQZm-s.txt) |
 | [【美国大选】特朗普 vs 哈里斯 经济政策有什么不一样？](https://www.youtube.com/watch?v=klrdS_Bdt5U) | 未分类 | 21:51 | 待转写 | — | — |
 | [这个百亿大佬，竟然是我师兄？他成功的秘诀是……](https://www.youtube.com/watch?v=mjsa45U4c6E) | 未分类 | 29:23 | 待转写 | — | — |
 | [一口气了解洗钱 它能玩得有多花](https://www.youtube.com/watch?v=s3iM7VslPsQ) | 未分类 | 33:34 | 待转写 | — | — |
