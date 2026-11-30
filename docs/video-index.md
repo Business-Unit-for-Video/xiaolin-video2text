@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@xiao_lin_shuo)。
 
-共 166 条：已转写 16，待转写 135，失败待处理 15，文件不完整 0。
+共 166 条：已转写 17，待转写 134，失败待处理 15，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -39,7 +39,7 @@
 | [特朗普打算怎么干美联储? \| 一口气了解美联储和白宫的世纪对抗](https://www.youtube.com/watch?v=OFmvWLBwDys) | 未分类 | 25:29 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_OFmvWLBwDys.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_OFmvWLBwDys.txt) |
 | [骗到国家差点破产?! 越南女首富被判死刑 \| 越南经济背后...](https://www.youtube.com/watch?v=AJLe1AEgz5M) | 未分类 | 14:28 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_AJLe1AEgz5M.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_AJLe1AEgz5M.txt) |
 | [关税过山车，特朗普究竟想干嘛？](https://www.youtube.com/watch?v=Op_lsH_ys5g) | 未分类 | 29:20 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_Op_lsH_ys5g.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_Op_lsH_ys5g.txt) |
-| [全球第一网红 \| 一边撒钱 一边赚钱 \| How?](https://www.youtube.com/watch?v=XCqFwufI_KM) | 未分类 | 18:04 | 待转写 | — | — |
+| [全球第一网红 \| 一边撒钱 一边赚钱 \| How?](https://www.youtube.com/watch?v=XCqFwufI_KM) | 未分类 | 18:04 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_XCqFwufI_KM.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_XCqFwufI_KM.txt) |
 | [一口气了解瑞士经济](https://www.youtube.com/watch?v=-HOzOBmQ5ro) | 未分类 | 35:20 | 待转写 | — | — |
 | [美国刹不住的贸易逆差，根本原因是什么?](https://www.youtube.com/watch?v=XDXeZk6a170) | 未分类 | 17:27 | 待转写 | — | — |
 | [一口气了解全球三大主权基金](https://www.youtube.com/watch?v=kIo2BAubO6k) | 未分类 | 26:02 | 待转写 | — | — |
