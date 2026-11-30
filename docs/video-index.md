@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@xiao_lin_shuo)。
 
-共 166 条：已转写 12，待转写 139，失败待处理 15，文件不完整 0。
+共 166 条：已转写 13，待转写 138，失败待处理 15，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -35,7 +35,7 @@
 | [一口气了解期货 (下)](https://www.youtube.com/watch?v=Ylvr5hl6hYo) | 未分类 | 27:04 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_Ylvr5hl6hYo.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_Ylvr5hl6hYo.txt) |
 | [一口气了解期货 (上)](https://www.youtube.com/watch?v=8qAHj1a0H4c) | 未分类 | 25:27 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_8qAHj1a0H4c.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_8qAHj1a0H4c.txt) |
 | [Everything You Need to Know About Stablecoins](https://www.youtube.com/watch?v=tm09cMTBTSU) | 未分类 | 28:36 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_tm09cMTBTSU.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_tm09cMTBTSU.txt) |
-| [一口气了解A股上市](https://www.youtube.com/watch?v=NYs-wpYp0bY) | 未分类 | 20:41 | 待转写 | — | — |
+| [一口气了解A股上市](https://www.youtube.com/watch?v=NYs-wpYp0bY) | 未分类 | 20:41 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_NYs-wpYp0bY.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_NYs-wpYp0bY.txt) |
 | [特朗普打算怎么干美联储? \| 一口气了解美联储和白宫的世纪对抗](https://www.youtube.com/watch?v=OFmvWLBwDys) | 未分类 | 25:29 | 待转写 | — | — |
 | [骗到国家差点破产?! 越南女首富被判死刑 \| 越南经济背后...](https://www.youtube.com/watch?v=AJLe1AEgz5M) | 未分类 | 14:28 | 待转写 | — | — |
 | [关税过山车，特朗普究竟想干嘛？](https://www.youtube.com/watch?v=Op_lsH_ys5g) | 未分类 | 29:20 | 待转写 | — | — |
