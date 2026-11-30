@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@xiao_lin_shuo)。
 
-共 166 条：已转写 19，待转写 132，失败待处理 15，文件不完整 0。
+共 166 条：已转写 20，待转写 131，失败待处理 15，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -42,7 +42,7 @@
 | [全球第一网红 \| 一边撒钱 一边赚钱 \| How?](https://www.youtube.com/watch?v=XCqFwufI_KM) | 未分类 | 18:04 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_XCqFwufI_KM.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_XCqFwufI_KM.txt) |
 | [一口气了解瑞士经济](https://www.youtube.com/watch?v=-HOzOBmQ5ro) | 未分类 | 35:20 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_-HOzOBmQ5ro.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_-HOzOBmQ5ro.txt) |
 | [美国刹不住的贸易逆差，根本原因是什么?](https://www.youtube.com/watch?v=XDXeZk6a170) | 未分类 | 17:27 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_XDXeZk6a170.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_XDXeZk6a170.txt) |
-| [一口气了解全球三大主权基金](https://www.youtube.com/watch?v=kIo2BAubO6k) | 未分类 | 26:02 | 待转写 | — | — |
+| [一口气了解全球三大主权基金](https://www.youtube.com/watch?v=kIo2BAubO6k) | 未分类 | 26:02 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_kIo2BAubO6k.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_kIo2BAubO6k.txt) |
 | [一口气了解全球十大主权基金](https://www.youtube.com/watch?v=31FpW6CMmYE) | 未分类 | 23:23 | 待转写 | — | — |
 | [一口气了解关税](https://www.youtube.com/watch?v=uiMsul6sKus) | 未分类 | 27:15 | 待转写 | — | — |
 | [Let's Talk About How I Make Money \| Our Team](https://www.youtube.com/watch?v=KosgUhdAL5w) | 未分类 | 14:41 | 待转写 | — | — |
