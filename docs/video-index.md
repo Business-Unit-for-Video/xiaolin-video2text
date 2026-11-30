@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@xiao_lin_shuo)。
 
-共 166 条：已转写 22，待转写 129，失败待处理 15，文件不完整 0。
+共 166 条：已转写 23，待转写 128，失败待处理 15，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -45,7 +45,7 @@
 | [一口气了解全球三大主权基金](https://www.youtube.com/watch?v=kIo2BAubO6k) | 未分类 | 26:02 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_kIo2BAubO6k.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_kIo2BAubO6k.txt) |
 | [一口气了解全球十大主权基金](https://www.youtube.com/watch?v=31FpW6CMmYE) | 未分类 | 23:23 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_31FpW6CMmYE.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_31FpW6CMmYE.txt) |
 | [一口气了解关税](https://www.youtube.com/watch?v=uiMsul6sKus) | 未分类 | 27:15 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_uiMsul6sKus.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_uiMsul6sKus.txt) |
-| [Let's Talk About How I Make Money \| Our Team](https://www.youtube.com/watch?v=KosgUhdAL5w) | 未分类 | 14:41 | 待转写 | — | — |
+| [Let's Talk About How I Make Money \| Our Team](https://www.youtube.com/watch?v=KosgUhdAL5w) | 未分类 | 14:41 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_KosgUhdAL5w.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_KosgUhdAL5w.txt) |
 | [一口气了解12万亿化债和中国的财政体系](https://www.youtube.com/watch?v=4hBpLHqBSOg) | 未分类 | 22:04 | 待转写 | — | — |
 | [全球最大奶茶公司的秘密](https://www.youtube.com/watch?v=BHxJg38OiOs) | 未分类 | 14:42 | 待转写 | — | — |
 | [一口气了解2024年的全球经济](https://www.youtube.com/watch?v=IQwDauuFxNA) | 未分类 | 41:44 | 待转写 | — | — |
