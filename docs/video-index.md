@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@xiao_lin_shuo)。
 
-共 166 条：已转写 30，待转写 121，失败待处理 15，文件不完整 0。
+共 166 条：已转写 31，待转写 120，失败待处理 15，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -53,7 +53,7 @@
 | [供应链到底有多重要? \| Supply Chain](https://www.youtube.com/watch?v=5nTPBvQZm-s) | 未分类 | 18:53 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_5nTPBvQZm-s.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_5nTPBvQZm-s.txt) |
 | [【美国大选】特朗普 vs 哈里斯 经济政策有什么不一样？](https://www.youtube.com/watch?v=klrdS_Bdt5U) | 未分类 | 21:51 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_klrdS_Bdt5U.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_klrdS_Bdt5U.txt) |
 | [这个百亿大佬，竟然是我师兄？他成功的秘诀是……](https://www.youtube.com/watch?v=mjsa45U4c6E) | 未分类 | 29:23 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_mjsa45U4c6E.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_mjsa45U4c6E.txt) |
-| [一口气了解洗钱 它能玩得有多花](https://www.youtube.com/watch?v=s3iM7VslPsQ) | 未分类 | 33:34 | 待转写 | — | — |
+| [一口气了解洗钱 它能玩得有多花](https://www.youtube.com/watch?v=s3iM7VslPsQ) | 未分类 | 33:34 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_s3iM7VslPsQ.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_s3iM7VslPsQ.txt) |
 | [美元开启降息周期了，所以呢?](https://www.youtube.com/watch?v=8C3HJGhI2JQ) | 未分类 | 20:54 | 待转写 | — | — |
 | [一口气了解迪拜经济和它奢华表面的背后...](https://www.youtube.com/watch?v=AMCUqgu_cTM) | 未分类 | 27:19 | 待转写 | — | — |
 | [汇率为什么涨跌 \| 美元跌宕50年](https://www.youtube.com/watch?v=Q73s8v_d46M) | 未分类 | 34:35 | 待转写 | — | — |
