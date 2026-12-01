@@ -1,15 +1,15 @@
 {
-  "status": "done_one",
-  "note": "one video processed, more pending",
+  "status": "finished_with_errors",
+  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/xiaolin/NLeXCApQD5I.%(ext)s', 'https://www.youtube.com/watch?v=NLeXCApQD5I'])",
   "destination": "xiaolin",
   "channel_url": "https://www.youtube.com/@xiao_lin_shuo",
   "include_members": false,
   "queue_total": 166,
-  "queue_index": 51,
-  "updated_at": 1796111580,
-  "updated_at_readable": "2026-12-01 07:53:00",
-  "current_video_id": "Wh9pRLoZg-A",
-  "current_title": "收购狂魔欧莱雅，最近又在搞什么新花样？",
-  "current_url": "https://www.youtube.com/watch?v=Wh9pRLoZg-A",
+  "queue_index": 52,
+  "updated_at": 1796111783,
+  "updated_at_readable": "2026-12-01 07:56:23",
+  "current_video_id": "NLeXCApQD5I",
+  "current_title": "新加坡为什么这么有钱?",
+  "current_url": "https://www.youtube.com/watch?v=NLeXCApQD5I",
   "current_tab": "videos"
 }
