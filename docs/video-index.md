@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@xiao_lin_shuo)。
 
-共 166 条：已转写 34，待转写 117，失败待处理 15，文件不完整 0。
+共 166 条：已转写 35，待转写 116，失败待处理 15，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -57,7 +57,7 @@
 | [美元开启降息周期了，所以呢?](https://www.youtube.com/watch?v=8C3HJGhI2JQ) | 未分类 | 20:54 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_8C3HJGhI2JQ.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_8C3HJGhI2JQ.txt) |
 | [一口气了解迪拜经济和它奢华表面的背后...](https://www.youtube.com/watch?v=AMCUqgu_cTM) | 未分类 | 27:19 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_AMCUqgu_cTM.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_AMCUqgu_cTM.txt) |
 | [汇率为什么涨跌 \| 美元跌宕50年](https://www.youtube.com/watch?v=Q73s8v_d46M) | 未分类 | 34:35 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_Q73s8v_d46M.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_Q73s8v_d46M.txt) |
-| [【硬核】一口气了解外汇 \| Everything You Need To Know About Foreign Exchange](https://www.youtube.com/watch?v=NM1hSguZ4fI) | 未分类 | 26:36 | 待转写 | — | — |
+| [【硬核】一口气了解外汇 \| Everything You Need To Know About Foreign Exchange](https://www.youtube.com/watch?v=NM1hSguZ4fI) | 未分类 | 26:36 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_NM1hSguZ4fI.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_NM1hSguZ4fI.txt) |
 | [收购狂魔欧莱雅，最近又在搞什么新花样？](https://www.youtube.com/watch?v=Wh9pRLoZg-A) | 未分类 | 13:18 | 待转写 | — | — |
 | [新加坡为什么这么有钱?](https://www.youtube.com/watch?v=NLeXCApQD5I) | 未分类 | 24:45 | 待转写 | — | — |
 | [一口气了解新加坡经济](https://www.youtube.com/watch?v=JsRLZhL56C4) | 未分类 | 30:21 | 待转写 | — | — |
