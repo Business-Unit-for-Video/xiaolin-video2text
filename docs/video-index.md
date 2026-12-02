@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@xiao_lin_shuo)。
 
-共 166 条：已转写 36，待转写 114，失败待处理 16，文件不完整 0。
+共 166 条：已转写 36，待转写 113，失败待处理 17，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -60,7 +60,7 @@
 | [【硬核】一口气了解外汇 \| Everything You Need To Know About Foreign Exchange](https://www.youtube.com/watch?v=NM1hSguZ4fI) | 未分类 | 26:36 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_NM1hSguZ4fI.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_NM1hSguZ4fI.txt) |
 | [收购狂魔欧莱雅，最近又在搞什么新花样？](https://www.youtube.com/watch?v=Wh9pRLoZg-A) | 未分类 | 13:18 | 已转写 | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/plain/xiaolin_Wh9pRLoZg-A.txt) | [打开](https://github.com/Business-Unit-for-Video/xiaolin-video2text/blob/main/youtube_channels/xiaolin/with_timestamps/xiaolin_Wh9pRLoZg-A.txt) |
 | [新加坡为什么这么有钱?](https://www.youtube.com/watch?v=NLeXCApQD5I) | 未分类 | 24:45 | 失败待处理 | — | — |
-| [一口气了解新加坡经济](https://www.youtube.com/watch?v=JsRLZhL56C4) | 未分类 | 30:21 | 待转写 | — | — |
+| [一口气了解新加坡经济](https://www.youtube.com/watch?v=JsRLZhL56C4) | 未分类 | 30:21 | 失败待处理 | — | — |
 | [最赚钱的投资品，你听说过么?](https://www.youtube.com/watch?v=EdsxoHQrhac) | 未分类 | 11:29 | 待转写 | — | — |
 | [【硬核】一口气了解黄金 \| 为什么暴涨? 投资黄金需要注意什么?](https://www.youtube.com/watch?v=B4jIyufgy-s) | 未分类 | 29:14 | 待转写 | — | — |
 | [日元历史性加息，意味着什么？](https://www.youtube.com/watch?v=eoa3OAmEaQw) | 未分类 | 12:29 | 待转写 | — | — |

@@ -1,0 +1,6 @@
+video_id: JsRLZhL56C4
+title: 一口气了解新加坡经济
+url: https://www.youtube.com/watch?v=JsRLZhL56C4
+tab: videos
+time: 2026-12-02 06:11:02
+error: CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/xiaolin/JsRLZhL56C4.%(ext)s', 'https://www.youtube.com/watch?v=JsRLZhL56C4'])

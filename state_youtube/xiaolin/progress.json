@@ -1,15 +1,15 @@
 {
   "status": "finished_with_errors",
-  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/xiaolin/NLeXCApQD5I.%(ext)s', 'https://www.youtube.com/watch?v=NLeXCApQD5I'])",
+  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/xiaolin/JsRLZhL56C4.%(ext)s', 'https://www.youtube.com/watch?v=JsRLZhL56C4'])",
   "destination": "xiaolin",
   "channel_url": "https://www.youtube.com/@xiao_lin_shuo",
   "include_members": false,
   "queue_total": 166,
-  "queue_index": 52,
-  "updated_at": 1796111783,
-  "updated_at_readable": "2026-12-01 07:56:23",
-  "current_video_id": "NLeXCApQD5I",
-  "current_title": "新加坡为什么这么有钱?",
-  "current_url": "https://www.youtube.com/watch?v=NLeXCApQD5I",
+  "queue_index": 53,
+  "updated_at": 1796191862,
+  "updated_at_readable": "2026-12-02 06:11:02",
+  "current_video_id": "JsRLZhL56C4",
+  "current_title": "一口气了解新加坡经济",
+  "current_url": "https://www.youtube.com/watch?v=JsRLZhL56C4",
   "current_tab": "videos"
 }

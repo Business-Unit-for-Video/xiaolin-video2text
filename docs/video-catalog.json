@@ -3,11 +3,11 @@
   "channel_url": "https://www.youtube.com/@xiao_lin_shuo",
   "repository": "Business-Unit-for-Video/xiaolin-video2text",
   "destination": "xiaolin",
-  "generated_at": "2026-12-01 07:54:28",
+  "generated_at": "2026-12-02 06:10:55",
   "counts": {
     "completed": 36,
-    "pending": 114,
-    "failed": 16,
+    "pending": 113,
+    "failed": 17,
     "partial": 0
   },
   "items": [
@@ -749,7 +749,7 @@
       "playlist_title": null,
       "playlist_index": null,
       "availability": null,
-      "transcript_status": "pending",
+      "transcript_status": "failed",
       "plain_url": null,
       "timestamps_url": null
     },
