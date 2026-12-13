@@ -3,14 +3,28 @@
   "channel_url": "https://www.youtube.com/@xiao_lin_shuo",
   "repository": "Business-Unit-for-Video/xiaolin-video2text",
   "destination": "xiaolin",
-  "generated_at": "2026-12-02 06:10:55",
+  "generated_at": "2026-12-13 06:54:51",
   "counts": {
     "completed": 36,
     "pending": 113,
-    "failed": 17,
+    "failed": 18,
     "partial": 0
   },
   "items": [
+    {
+      "id": "p5bC9gIP3hQ",
+      "title": "全球怎么同时陷入国债危机了？",
+      "url": "https://www.youtube.com/watch?v=p5bC9gIP3hQ",
+      "duration": 1329,
+      "tab": "videos",
+      "playlist_id": null,
+      "playlist_title": null,
+      "playlist_index": null,
+      "availability": null,
+      "transcript_status": "failed",
+      "plain_url": null,
+      "timestamps_url": null
+    },
     {
       "id": "BHQEtI_JZhg",
       "title": "GTA背后的千亿豪赌",

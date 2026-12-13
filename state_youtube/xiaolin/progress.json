@@ -1,15 +1,15 @@
 {
   "status": "finished_with_errors",
-  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/xiaolin/JsRLZhL56C4.%(ext)s', 'https://www.youtube.com/watch?v=JsRLZhL56C4'])",
+  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/xiaolin/p5bC9gIP3hQ.%(ext)s', 'https://www.youtube.com/watch?v=p5bC9gIP3hQ'])",
   "destination": "xiaolin",
   "channel_url": "https://www.youtube.com/@xiao_lin_shuo",
   "include_members": false,
-  "queue_total": 166,
-  "queue_index": 53,
-  "updated_at": 1796191862,
-  "updated_at_readable": "2026-12-02 06:11:02",
-  "current_video_id": "JsRLZhL56C4",
-  "current_title": "一口气了解新加坡经济",
-  "current_url": "https://www.youtube.com/watch?v=JsRLZhL56C4",
+  "queue_total": 167,
+  "queue_index": 1,
+  "updated_at": 1797144897,
+  "updated_at_readable": "2026-12-13 06:54:57",
+  "current_video_id": "p5bC9gIP3hQ",
+  "current_title": "全球怎么同时陷入国债危机了？",
+  "current_url": "https://www.youtube.com/watch?v=p5bC9gIP3hQ",
   "current_tab": "videos"
 }
