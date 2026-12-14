@@ -1,0 +1,6 @@
+video_id: EdsxoHQrhac
+title: 最赚钱的投资品，你听说过么?
+url: https://www.youtube.com/watch?v=EdsxoHQrhac
+tab: videos
+time: 2026-12-14 01:06:26
+error: CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/xiaolin/EdsxoHQrhac.%(ext)s', 'https://www.youtube.com/watch?v=EdsxoHQrhac'])
