@@ -2,8 +2,22 @@
   "destination": "xiaolin",
   "channel_url": "https://www.youtube.com/@xiao_lin_shuo",
   "include_members": false,
-  "generated_at": "2026-12-14 01:06:19",
+  "generated_at": "2026-12-14 15:49:20",
   "items": [
+    {
+      "id": "6YIsxfqqMiU",
+      "title": "全球陷入国债危机，各国政府怎么救？",
+      "url": "https://www.youtube.com/watch?v=6YIsxfqqMiU",
+      "tab": "videos",
+      "duration": 914,
+      "playlist_id": null,
+      "playlist_title": null,
+      "playlist_index": null,
+      "availability": null,
+      "live_status": null,
+      "is_live": false,
+      "is_upcoming": false
+    },
     {
       "id": "p5bC9gIP3hQ",
       "title": "全球怎么同时陷入国债危机了？",

@@ -1,0 +1,6 @@
+video_id: 6YIsxfqqMiU
+title: 全球陷入国债危机，各国政府怎么救？
+url: https://www.youtube.com/watch?v=6YIsxfqqMiU
+tab: videos
+time: 2026-12-14 15:50:41
+error: CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/xiaolin/6YIsxfqqMiU.%(ext)s', 'https://www.youtube.com/watch?v=6YIsxfqqMiU'])
