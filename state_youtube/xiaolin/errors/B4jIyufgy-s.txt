@@ -1,0 +1,6 @@
+video_id: B4jIyufgy-s
+title: 【硬核】一口气了解黄金 | 为什么暴涨? 投资黄金需要注意什么?
+url: https://www.youtube.com/watch?v=B4jIyufgy-s
+tab: videos
+time: 2026-12-15 13:22:13
+error: CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/xiaolin/B4jIyufgy-s.%(ext)s', 'https://www.youtube.com/watch?v=B4jIyufgy-s'])
