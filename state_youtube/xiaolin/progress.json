@@ -1,15 +1,15 @@
 {
   "status": "finished_with_errors",
-  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/xiaolin/B4jIyufgy-s.%(ext)s', 'https://www.youtube.com/watch?v=B4jIyufgy-s'])",
+  "note": "CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/xiaolin/eoa3OAmEaQw.%(ext)s', 'https://www.youtube.com/watch?v=eoa3OAmEaQw'])",
   "destination": "xiaolin",
   "channel_url": "https://www.youtube.com/@xiao_lin_shuo",
   "include_members": false,
   "queue_total": 168,
-  "queue_index": 57,
-  "updated_at": 1797340933,
-  "updated_at_readable": "2026-12-15 13:22:13",
-  "current_video_id": "B4jIyufgy-s",
-  "current_title": "【硬核】一口气了解黄金 | 为什么暴涨? 投资黄金需要注意什么?",
-  "current_url": "https://www.youtube.com/watch?v=B4jIyufgy-s",
+  "queue_index": 58,
+  "updated_at": 1797389891,
+  "updated_at_readable": "2026-12-16 02:58:11",
+  "current_video_id": "eoa3OAmEaQw",
+  "current_title": "日元历史性加息，意味着什么？",
+  "current_url": "https://www.youtube.com/watch?v=eoa3OAmEaQw",
   "current_tab": "videos"
 }

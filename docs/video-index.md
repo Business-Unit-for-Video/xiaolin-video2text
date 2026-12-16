@@ -2,7 +2,7 @@
 
 来源：[YouTube 频道](https://www.youtube.com/@xiao_lin_shuo)。
 
-共 168 条：已转写 36，待转写 111，失败待处理 21，文件不完整 0。
+共 168 条：已转写 36，待转写 110，失败待处理 22，文件不完整 0。
 
 标题和播放列表分类取自 YouTube 视频清单；只有实际生成的文本才显示文档链接。
 
@@ -65,7 +65,7 @@
 | [一口气了解新加坡经济](https://www.youtube.com/watch?v=JsRLZhL56C4) | 未分类 | 30:21 | 失败待处理 | — | — |
 | [最赚钱的投资品，你听说过么?](https://www.youtube.com/watch?v=EdsxoHQrhac) | 未分类 | 11:29 | 失败待处理 | — | — |
 | [【硬核】一口气了解黄金 \| 为什么暴涨? 投资黄金需要注意什么?](https://www.youtube.com/watch?v=B4jIyufgy-s) | 未分类 | 29:14 | 失败待处理 | — | — |
-| [日元历史性加息，意味着什么？](https://www.youtube.com/watch?v=eoa3OAmEaQw) | 未分类 | 12:29 | 待转写 | — | — |
+| [日元历史性加息，意味着什么？](https://www.youtube.com/watch?v=eoa3OAmEaQw) | 未分类 | 12:29 | 失败待处理 | — | — |
 | [一口气了解AMD \| 别光盯着英伟达了~](https://www.youtube.com/watch?v=cnTSFpSqYSM) | 未分类 | 27:17 | 待转写 | — | — |
 | [一口气了解全球经济 (下) \| 我是怎么分析经济问题的](https://www.youtube.com/watch?v=pYIwaHYmcUs) | 未分类 | 26:04 | 待转写 | — | — |
 | [一口气了解全球经济形势](https://www.youtube.com/watch?v=qk5hdxFJXg8) | 未分类 | 30:26 | 待转写 | — | — |

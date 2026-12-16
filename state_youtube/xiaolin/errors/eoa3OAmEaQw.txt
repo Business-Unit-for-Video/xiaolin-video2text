@@ -1,0 +1,6 @@
+video_id: eoa3OAmEaQw
+title: 日元历史性加息，意味着什么？
+url: https://www.youtube.com/watch?v=eoa3OAmEaQw
+tab: videos
+time: 2026-12-16 02:58:11
+error: CalledProcessError(1, ['yt-dlp', '--remote-components', 'ejs:github', '--extractor-args', 'youtube:player_client=android;formats=missing_pot', '--no-playlist', '--match-filter', 'availability = public & !is_live & !is_upcoming', '--socket-timeout', '30', '--retries', '2', '--fragment-retries', '2', '-f', 'ba/bestaudio/best', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/xiaolin/eoa3OAmEaQw.%(ext)s', 'https://www.youtube.com/watch?v=eoa3OAmEaQw'])
